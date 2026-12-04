@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>trabalho04</title>
+    <link rel="stylesheet" href="modelo/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container my-5">
+        <h1 class="mb-4">Perguntas Frequentes sobre Java</h1>
+
+        <div class="accordion" id="accordionFaq">
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta1" aria-expanded="true" aria-controls="pergunta1">
+                        1. O que é Java?
+                    </button>
+                </h2>
+                <div id="pergunta1" class="accordion-collapse collapse show" data-bs-parent="#accordionFaq">
+                    <div class="accordion-body">
+                        Java é uma linguagem de programação <strong>orientada a objetos</strong>, criada pela Sun Microsystems em 1995 e hoje mantida pela Oracle. É utilizada para desenvolver sistemas desktop, aplicações web, aplicativos Android e sistemas corporativos. Uma de suas principais características é a <strong>portabilidade</strong>: o mesmo programa pode ser executado em diferentes sistemas operacionais por meio da JVM, seguindo o lema <em>"Write once, run anywhere"</em>.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta2" aria-expanded="false" aria-controls="pergunta2">
+                        2. O que são JDK, JRE e JVM?
+                    </button>
+                </h2>
+                <div id="pergunta2" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                    <div class="accordion-body">
+                        <strong>JVM</strong> (Java Virtual Machine) é a máquina virtual que executa o código compilado (bytecode). <strong>JRE</strong> (Java Runtime Environment) reúne a JVM e as bibliotecas necessárias para rodar programas. <strong>JDK</strong> (Java Development Kit) inclui o JRE e as ferramentas de desenvolvimento, como o compilador <code>javac</code>. Para programar, é necessário instalar o JDK.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta3" aria-expanded="false" aria-controls="pergunta3">
+                        3. O que são variáveis em Java?
+                    </button>
+                </h2>
+                <div id="pergunta3" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                    <div class="accordion-body">
+                        Variáveis são espaços na memória utilizados para armazenar informações durante a execução de um programa. Em Java, cada variável possui um tipo de dado, como <code>int</code> para números inteiros, <code>double</code> para números decimais, <code>char</code> para um caractere, <code>boolean</code> para verdadeiro/falso e <code>String</code> para textos. Exemplo: <code>int idade = 18;</code>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta4" aria-expanded="false" aria-controls="pergunta4">
+                        4. Qual é a diferença entre uma função e um procedimento em Java?
+                    </button>
+                </h2>
+                <div id="pergunta4" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                    <div class="accordion-body">
+                        Em Java, ambos são métodos utilizados para organizar e reutilizar códigos. A principal diferença é que um método com retorno utiliza um tipo de dado, como <code>int</code> ou <code>double</code>, para devolver um resultado através do <code>return</code>. Já um procedimento utiliza <code>void</code>, pois executa uma tarefa sem retornar um valor.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta5" aria-expanded="false" aria-controls="pergunta5">
+                        5. Como funcionam as estruturas de condição e repetição?
+                    </button>
+                </h2>
+                <div id="pergunta5" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                    <div class="accordion-body">
+                        As estruturas de <strong>condição</strong> (<code>if</code>, <code>else</code> e <code>switch</code>) executam um bloco de código apenas quando uma condição é verdadeira. As estruturas de <strong>repetição</strong> (<code>for</code>, <code>while</code> e <code>do-while</code>) repetem um bloco várias vezes, enquanto uma condição for satisfeita.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta6" aria-expanded="false" aria-controls="pergunta6">
+                        6. O que são classes e objetos?
+                    </button>
+                </h2>
+                <div id="pergunta6" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                    <div class="accordion-body">
+                        Uma <strong>classe</strong> é um molde que define atributos (características) e métodos (ações). Um <strong>objeto</strong> é uma instância criada a partir desse molde usando a palavra <code>new</code>. Exemplo: a classe <code>Carro</code> pode ter o atributo <code>modelo</code> e o método <code>acelerar()</code>, e cada carro criado é um objeto diferente.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta7" aria-expanded="false" aria-controls="pergunta7">
+                        7. Quais são os quatro pilares da Programação Orientada a Objetos?
+                    </button>
+                </h2>
+                <div id="pergunta7" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                    <div class="accordion-body">
+                        <strong>Abstração:</strong> representar apenas o que é importante de um objeto real.<br>
+                        <strong>Encapsulamento:</strong> proteger os dados com <code>private</code> e acessá-los por métodos <em>get</em> e <em>set</em>.<br>
+                        <strong>Herança:</strong> uma classe reaproveita atributos e métodos de outra usando <code>extends</code>.<br>
+                        <strong>Polimorfismo:</strong> um mesmo método pode se comportar de formas diferentes em classes diferentes.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta8" aria-expanded="false" aria-controls="pergunta8">
+                        8. Java e JavaScript são a mesma coisa?
+                    </button>
+                </h2>
+                <div id="pergunta8" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                    <div class="accordion-body">
+                        <strong>Não.</strong> Apesar do nome parecido, são linguagens diferentes. Java é compilada e executada na JVM, sendo usada em sistemas e aplicativos. JavaScript é interpretada e roda principalmente nos navegadores, sendo usada para deixar páginas web interativas.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <script src="modelo/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
